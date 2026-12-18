@@ -1,0 +1,39 @@
+# OS & Editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Secrets & Local Env
+.env
+.env.*
+!.env.example
+
+# AI Working Artifacts & Local Config
+.tmp/
+.claude/settings.local.json
+
+# Node & Next.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+pnpm-debug.log*
+
+# Local App Launcher
+IELTS.app/
+
+# Local SQLite Database
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Local Personal Practice Content (keep sample-* items trackable for dev/testing)
+content/listening/*
+content/reading/*
+!content/listening/sample-*
+!content/reading/sample-*

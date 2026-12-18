@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf8f5;
+  --surface: #ffffff;
+  --surface-subtle: #f4f1ec;
+  --surface-exam-bar: #f4f3ef;
+  --foreground: #1f1d24;
+  --muted: #6e6775;
+  --border: #e8e2dc;
+  --border-strong: #d5cdc5;
+  --plum: #5e506b;
+  --plum-hover: #4d4059;
+  --plum-soft: #f3eff6;
+  --plum-border: #d8cfe2;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom subtle scrollbars for split panes */
+.pane-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.pane-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.pane-scroll::-webkit-scrollbar-thumb {
+  background: #d5cdc5;
+  border-radius: 9999px;
+}
+
+.pane-scroll::-webkit-scrollbar-thumb:hover {
+  background: #b7ada4;
+}
+
+/* Soft hero gradient inspired by warm quiet study stationery */
+.hero-stationery-bg {
+  background:
+    radial-gradient(circle at 82% 48%, rgba(217, 207, 228, 0.42) 0%, rgba(244, 239, 248, 0.16) 42%, transparent 72%),
+    linear-gradient(135deg, #fbf9f7 0%, #f7f4f9 52%, #f5f1f6 100%);
+}

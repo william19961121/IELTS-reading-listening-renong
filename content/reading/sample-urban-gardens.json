@@ -1,0 +1,102 @@
+{
+  "id": "sample-urban-gardens",
+  "type": "reading",
+  "title": "Rooftop Gardens in Modern Cities",
+  "titleZh": "现代城市的屋顶花园（脱敏示例题）",
+  "part": "P1",
+  "source": "Built-in Sample",
+  "difficulty": "easy",
+  "tags": ["示例题", "判断题", "填空题"],
+  "durationMinutes": 10,
+  "passage": {
+    "title": "Rooftop Gardens in Modern Cities",
+    "subtitle": "How unused concrete roofs are becoming productive green infrastructure",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "As urban populations expand, cities face rising summer temperatures caused by dark concrete and asphalt surfaces that absorb solar heat. Planners increasingly view flat building rooftops, which account for up to a quarter of total surface area in dense districts, as an underused resource for cooling neighborhoods.",
+        "translationZh": "随着城市人口不断增长，深色混凝土和沥青路面吸收大量太阳热量，导致城市夏季气温持续攀升。规划师们越来越把高密度城区中可占总表面积高达四分之一的建筑平屋顶，视为一种尚未充分利用的社区降温资源。"
+      },
+      {
+        "label": "B",
+        "text": "Beyond temperature reduction, rooftop soil layers act like sponges during heavy storms. By retaining rainwater temporarily, planted roofs slow down runoff and relieve pressure on aging municipal drainage pipes, reducing the risk of flash flooding.",
+        "translationZh": "除了降温之外，屋顶的土壤层在暴雨期间还能像海绵一样发挥作用。通过暂时蓄留雨水，绿化屋顶能够减缓地表径流，减轻老化市政排水管道的压力，从而降低突发性内涝的风险。"
+      },
+      {
+        "label": "C",
+        "text": "Despite these advantages, converting an older commercial roof is rarely effortless. Engineers must first confirm that the structure can carry the weight of saturated soil, waterproof membranes, and maintenance workers, a process that often raises initial installation costs.",
+        "translationZh": "尽管具备这些优势，改造老旧商业建筑的屋顶却绝非易事。工程师必须首先确认建筑结构能够承受吸饱水的土壤、防水膜以及维护人员的重量，而这一评估与加固过程往往会推高初期安装成本。"
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "id": "g1",
+      "title": "Questions 1-3",
+      "instructions": "Do the following statements agree with the information given in the passage?\nWrite **TRUE**, **FALSE** or **NOT GIVEN**.",
+      "type": "tfng",
+      "questions": [
+        {
+          "id": "q1",
+          "number": 1,
+          "prompt": "Flat rooftops can represent as much as 25 percent of the surface area in densely built city districts.",
+          "answer": "TRUE",
+          "evidenceParagraph": "A",
+          "evidence": "flat building rooftops, which account for up to a quarter of total surface area in dense districts",
+          "explanation": "A 段明确指出平屋顶在密集城区可占总表面积的高达四分之一（a quarter = 25%）。"
+        },
+        {
+          "id": "q2",
+          "number": 2,
+          "prompt": "Planted roofs eliminate the need for underground drainage systems completely.",
+          "answer": "FALSE",
+          "evidenceParagraph": "B",
+          "evidence": "slow down runoff and relieve pressure on aging municipal drainage pipes",
+          "explanation": "B 段说明屋顶绿化只是减缓径流并缓解排水管道压力，而非完全取代排水系统。"
+        },
+        {
+          "id": "q3",
+          "number": 3,
+          "prompt": "Most city governments now offer full financial subsidies for residential rooftop gardens.",
+          "answer": "NOT GIVEN",
+          "evidenceParagraph": "C",
+          "evidence": "a process that often raises initial installation costs.",
+          "explanation": "原文只提到结构评估会提高初期安装成本，并未提及政府补贴政策。"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Questions 4-5",
+      "instructions": "Complete the notes below. Write **ONE WORD ONLY** from the passage for each answer.",
+      "type": "fill_blank",
+      "bodyBlocks": [
+        {
+          "kind": "bullets",
+          "items": [
+            "During storms, rooftop soil holds {{q4}} briefly to lower flood risks.",
+            "Before conversion, {{q5}} need to verify whether the existing building can support extra weight."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q4",
+          "number": 4,
+          "answer": "rainwater",
+          "evidenceParagraph": "B",
+          "evidence": "By retaining rainwater temporarily, planted roofs slow down runoff",
+          "explanation": "B 段原词 retaining rainwater temporarily 对应 holds ... briefly。"
+        },
+        {
+          "id": "q5",
+          "number": 5,
+          "answer": "engineers",
+          "evidenceParagraph": "C",
+          "evidence": "Engineers must first confirm that the structure can carry the weight",
+          "explanation": "C 段明确主语为 Engineers。"
+        }
+      ]
+    }
+  ]
+}
